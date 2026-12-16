@@ -1,0 +1,9 @@
+project: savantenvs/zpp_bits
+target: rpc
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/rpc/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_rpc
+    libfuzzer: true
+    timeout: 5

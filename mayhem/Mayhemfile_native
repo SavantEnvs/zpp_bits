@@ -1,0 +1,9 @@
+project: savantenvs/zpp_bits
+target: native
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/native/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/build/fuzz_native
+    libfuzzer: true
+    timeout: 5
